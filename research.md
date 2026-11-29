@@ -62,7 +62,7 @@ The radiation emitted or scattered by ensembles of interacting emitters, for exa
 
 ### Chiral sensing and resolution
 
-Chirality is a fundamental property of many molecules and plays a central role in chemistry and biology. However, distinguishing between molecular enantiomers remains a challenging task. We investigate novel approaches to enantiomer discrimination by engineering either the external electromagnetic environment of chiral molecules, for example through helicity-preserving metasurfaces and optical cavities, or by exploiting internal molecular degrees of freedom, such as spin. 
+Chirality is a fundamental property of many molecules and plays a central role in chemistry and biology. Molecular enantiomers can be distinguished through their opposite optical activity, which is, however, typically weak, making their discrimination challenging. We investigate novel approaches to enantiomer discrimination by engineering either the external electromagnetic environment, for example through helicity-preserving metasurfaces and optical cavities, or by exploiting internal molecular degrees of freedom, such as spin.
 
 <p align="center">
   <img src="chiral.png"
