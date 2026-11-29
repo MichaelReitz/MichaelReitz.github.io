@@ -44,7 +44,7 @@ Nonlinear optical spectroscopy provides a powerful means of accessing the micros
 
 ### Cooperative light scattering in atomic arrays
 
-The radiation emitted or scattered by ensembles of interacting emitters, for example when arranged in ordered arrays, can differ fundamentally from that of individual emitters. Photon-mediated interactions between emitters give rise to collective phenomena such as superradiance, subradiance, and directional light scattering. We explore how these effects can be harnessed to control the propagation of light in novel quantum metasurfaces.
+The radiation emitted or scattered by ensembles of interacting emitters, for example when arranged in ordered arrays, can differ fundamentally from that of individual emitters. Photon-mediated interactions between emitters give rise to collective phenomena such as superradiance, subradiance, and directional light scattering. We explore how these effects can be harnessed, e.g., to control the propagation of light in novel quantum metasurfaces.
 
 <p align="center">
   <img src="teaserfigure.png"
