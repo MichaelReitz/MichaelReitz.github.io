@@ -109,7 +109,7 @@ Here I keep a gallery of sunsets, most of them captured along the Southern Calif
   <button class="ss-btn prev" id="ssPrev">&#8592;</button>
   <button class="ss-btn next" id="ssNext">&#8594;</button>
   <div class="ss-footer">
-    <span class="ss-counter" id="ssCtr">1 / 13</span>
+    <span class="ss-counter" id="ssCtr">1 / 14</span>
     <div class="ss-dots" id="ssDots"></div>
   </div>
 </div>
