@@ -5,7 +5,7 @@ layout: default
 
 ## Research
 
-The following gives some insight into my current research areas. They are not rigid categories and are closely interconnected.
+The following gives some insight into my main current research areas. They are not rigid categories and are closely interconnected.
 
 ### Strong light-matter coupling
 
