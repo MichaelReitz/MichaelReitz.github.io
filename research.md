@@ -43,6 +43,24 @@ Nonlinear optical spectroscopy provides a powerful means of accessing the micros
 
 ---
 
+### Chiral sensing and resolution
+
+Chirality is a fundamental property of many molecules and plays a central role in chemistry and biology. Molecular enantiomers can be distinguished through their opposite optical activity, which is, however, typically weak, making their discrimination challenging. We investigate novel approaches to enantiomer discrimination by engineering either the external electromagnetic environment, for example through helicity-preserving metasurfaces and optical cavities, or by exploiting internal molecular degrees of freedom, such as spin.
+
+<p align="center">
+  <img src="chiral.png"
+       alt="Chiral sensing and resolution"
+       style="width:100%; max-width:500px; height:auto;">
+</p>
+
+*A helicity-preserving cavity formed by double-layered metasurface mirrors, which can be used for the sensitive detection of chiral molecules. Figure credit: Alexandra Genes, Genes design.*
+
+**Selected publications:**
+- [Phys. Rev. Lett. **132**, 043602 (2024)](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.132.043602)
+- [J. Am. Chem. Soc. **147**, 11502 (2025)](https://pubs.acs.org/doi/full/10.1021/jacs.5c11502)
+
+---
+
 ### Cooperative light scattering in atomic arrays
 
 The radiation emitted or scattered by ensembles of interacting emitters, for example when arranged in ordered arrays, can differ fundamentally from that of individual emitters. Photon-mediated interactions between emitters give rise to collective phenomena such as superradiance, subradiance, and directional light scattering. We explore how these effects can be harnessed, e.g., to control the propagation of light in novel quantum metasurfaces.
@@ -59,20 +77,4 @@ The radiation emitted or scattered by ensembles of interacting emitters, for exa
 - [PRX Quantum **3**, 010201 (2022) (Tutorial article)](https://journals.aps.org/prxquantum/abstract/10.1103/PRXQuantum.3.010201)
 - [Optics Express **31**, 6003 (2023)](https://opg.optica.org/oe/viewmedia.cfm?uri=oe-31-4-6003&html=true)
 
----
 
-### Chiral sensing and resolution
-
-Chirality is a fundamental property of many molecules and plays a central role in chemistry and biology. Molecular enantiomers can be distinguished through their opposite optical activity, which is, however, typically weak, making their discrimination challenging. We investigate novel approaches to enantiomer discrimination by engineering either the external electromagnetic environment, for example through helicity-preserving metasurfaces and optical cavities, or by exploiting internal molecular degrees of freedom, such as spin.
-
-<p align="center">
-  <img src="chiral.png"
-       alt="Chiral sensing and resolution"
-       style="width:100%; max-width:500px; height:auto;">
-</p>
-
-*A helicity-preserving cavity formed by double-layered metasurface mirrors, which can be used for the sensitive detection of chiral molecules. Figure credit: Alexandra Genes, Genes design.*
-
-**Selected publications:**
-- [Phys. Rev. Lett. **132**, 043602 (2024)](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.132.043602)
-- [J. Am. Chem. Soc. **147**, 11502 (2025)](https://pubs.acs.org/doi/full/10.1021/jacs.5c11502)
