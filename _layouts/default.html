@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="{{ site.lang | default: "en-US" }}">
   <head>
     <meta charset="UTF-8">
@@ -15,26 +15,34 @@
       /* Dark mode toggle button */
       #theme-toggle {
         position: fixed;
-        top: 14px;
-        right: 18px;
+        top: 16px;
+        right: 20px;
         z-index: 1000;
-        background: none;
-        border: 2px solid rgba(255,255,255,0.5);
-        border-radius: 50%;
-        width: 38px;
-        height: 38px;
-        font-size: 18px;
+        background: rgba(255,255,255,0.12);
+        border: 1px solid rgba(255,255,255,0.25);
+        border-radius: 20px;
+        padding: 5px 12px;
+        font-size: 14px;
         cursor: pointer;
         display: flex;
         align-items: center;
-        justify-content: center;
-        transition: border-color 0.2s, background 0.2s, transform 0.15s;
+        gap: 5px;
+        color: rgba(255,255,255,0.9);
+        font-family: inherit;
+        backdrop-filter: blur(6px);
+        -webkit-backdrop-filter: blur(6px);
+        box-shadow: 0 1px 4px rgba(0,0,0,0.15);
+        transition: background 0.2s, border-color 0.2s, transform 0.15s, box-shadow 0.2s;
         line-height: 1;
-        padding: 0;
       }
       #theme-toggle:hover {
-        background: rgba(255,255,255,0.15);
-        transform: scale(1.1);
+        background: rgba(255,255,255,0.22);
+        border-color: rgba(255,255,255,0.45);
+        transform: translateY(-1px);
+        box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+      }
+      #theme-toggle:active {
+        transform: translateY(0);
       }
 
       /* Dark mode overrides */
@@ -86,11 +94,14 @@
         color: #58a6ff;
       }
       html[data-theme="dark"] #theme-toggle {
-        border-color: rgba(139,148,158,0.5);
+        background: rgba(255,255,255,0.07);
+        border-color: rgba(139,148,158,0.4);
         color: #e6edf3;
+        box-shadow: 0 1px 4px rgba(0,0,0,0.3);
       }
       html[data-theme="dark"] #theme-toggle:hover {
-        background: rgba(139,148,158,0.15);
+        background: rgba(255,255,255,0.13);
+        border-color: rgba(139,148,158,0.6);
       }
 
       /* Smooth transitions */
@@ -100,7 +111,7 @@
     </style>
   </head>
   <body>
-    <button id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">🌙</button>
+    <button id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">ðŸŒ™</button>
 
     <div class="wrapper">
       <header>
@@ -159,11 +170,11 @@
         function applyTheme(theme) {
           if (theme === 'dark') {
             html.setAttribute('data-theme', 'dark');
-            toggle.textContent = '☀️';
+            toggle.textContent = 'â˜€ï¸';
             toggle.setAttribute('title', 'Switch to light mode');
           } else {
             html.removeAttribute('data-theme');
-            toggle.textContent = '🌙';
+            toggle.textContent = 'ðŸŒ™';
             toggle.setAttribute('title', 'Switch to dark mode');
           }
         }
@@ -185,3 +196,5 @@
     </script>
   </body>
 </html>
+
+
