@@ -49,6 +49,15 @@ Physics, Journal of Chemical Physics, Journal of Physical Chemistry Letters
 }
 .talks-scroll::-webkit-scrollbar { height: 5px; }
 .talks-scroll::-webkit-scrollbar-thumb { background: #ccc; border-radius: 3px; }
+.talk-slides {
+  font-size: 0.72em;
+  color: #0969da;
+  text-decoration: none;
+  margin-top: auto;
+  padding-top: 4px;
+}
+.talk-slides:hover { text-decoration: underline; }
+html[data-theme="dark"] .talk-slides { color: #58a6ff; }
 .talk-card {
   flex: 0 0 220px;
   border: 1px solid #d0d7de;
@@ -136,6 +145,7 @@ html[data-theme="dark"] .talks-scroll::-webkit-scrollbar-thumb { background: #44
     <div class="talk-title">Nonlinear semiclassical spectroscopy of ultrafast molecular polariton dynamics</div>
     <div class="talk-venue">E-MRS Spring Meeting</div>
     <div class="talk-loc">Strasbourg, France</div>
+    <a class="talk-slides" href="/talks/EMRS_Strasbourg_2026.pdf" target="_blank">Slides ↗</a>
   </div>
 
   <div class="talk-card">
