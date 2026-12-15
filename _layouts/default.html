@@ -15,34 +15,31 @@
       /* Dark mode toggle button */
       #theme-toggle {
         position: fixed;
-        top: 16px;
-        right: 20px;
+        top: 14px;
+        right: 18px;
         z-index: 1000;
-        background: rgba(255,255,255,0.12);
-        border: 1px solid rgba(255,255,255,0.25);
-        border-radius: 20px;
-        padding: 5px 12px;
-        font-size: 14px;
+        background: #fff;
+        border: 1px solid #d0d7de;
+        border-radius: 50%;
+        width: 32px;
+        height: 32px;
         cursor: pointer;
         display: flex;
         align-items: center;
-        gap: 5px;
-        color: rgba(255,255,255,0.9);
-        font-family: inherit;
-        backdrop-filter: blur(6px);
-        -webkit-backdrop-filter: blur(6px);
-        box-shadow: 0 1px 4px rgba(0,0,0,0.15);
-        transition: background 0.2s, border-color 0.2s, transform 0.15s, box-shadow 0.2s;
-        line-height: 1;
+        justify-content: center;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        transition: background 0.2s, border-color 0.2s, box-shadow 0.2s;
+        padding: 0;
+        color: #57606a;
       }
       #theme-toggle:hover {
-        background: rgba(255,255,255,0.22);
-        border-color: rgba(255,255,255,0.45);
-        transform: translateY(-1px);
-        box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+        box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+        border-color: #aaa;
       }
-      #theme-toggle:active {
-        transform: translateY(0);
+      #theme-toggle svg {
+        width: 15px;
+        height: 15px;
+        display: block;
       }
 
       /* Dark mode overrides */
@@ -100,14 +97,13 @@
         color: #58a6ff;
       }
       html[data-theme="dark"] #theme-toggle {
-        background: rgba(255,255,255,0.07);
-        border-color: rgba(139,148,158,0.4);
-        color: #e6edf3;
-        box-shadow: 0 1px 4px rgba(0,0,0,0.3);
+        background: #21262d;
+        border-color: #30363d;
+        color: #c9d1d9;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.3);
       }
       html[data-theme="dark"] #theme-toggle:hover {
-        background: rgba(255,255,255,0.13);
-        border-color: rgba(139,148,158,0.6);
+        border-color: #8b949e;
       }
 
       /* Smooth transitions */
@@ -117,7 +113,22 @@
     </style>
   </head>
   <body>
-    <button id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">ðŸŒ™</button>
+    <button id="theme-toggle" aria-label="Toggle dark mode" title="Switch to dark mode">
+      <svg id="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+      </svg>
+      <svg id="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none">
+        <circle cx="12" cy="12" r="5"/>
+        <line x1="12" y1="1" x2="12" y2="3"/>
+        <line x1="12" y1="21" x2="12" y2="23"/>
+        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+        <line x1="1" y1="12" x2="3" y2="12"/>
+        <line x1="21" y1="12" x2="23" y2="12"/>
+        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+      </svg>
+    </button>
 
     <div class="wrapper">
       <header>
@@ -172,16 +183,22 @@
       (function() {
         var toggle = document.getElementById('theme-toggle');
         var html = document.documentElement;
+        var moon = document.getElementById('icon-moon');
+        var sun = document.getElementById('icon-sun');
 
         function applyTheme(theme) {
           if (theme === 'dark') {
             html.setAttribute('data-theme', 'dark');
-            toggle.textContent = 'â˜€ï¸';
+            moon.style.display = 'none';
+            sun.style.display = 'block';
             toggle.setAttribute('title', 'Switch to light mode');
+            toggle.setAttribute('aria-label', 'Switch to light mode');
           } else {
             html.removeAttribute('data-theme');
-            toggle.textContent = 'ðŸŒ™';
+            moon.style.display = 'block';
+            sun.style.display = 'none';
             toggle.setAttribute('title', 'Switch to dark mode');
+            toggle.setAttribute('aria-label', 'Switch to dark mode');
           }
         }
 
@@ -193,8 +210,7 @@
         }
 
         toggle.addEventListener('click', function() {
-          var current = html.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
-          var next = current === 'dark' ? 'light' : 'dark';
+          var next = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
           localStorage.setItem('theme', next);
           applyTheme(next);
         });
@@ -202,6 +218,3 @@
     </script>
   </body>
 </html>
-
-
-
