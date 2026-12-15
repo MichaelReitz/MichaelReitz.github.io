@@ -125,10 +125,11 @@ html[data-theme="dark"] .talks-scroll::-webkit-scrollbar-thumb { background: #44
 
   <div class="talk-card">
     <span class="talk-year">2026</span>
-    <span class="talk-badge badge-invited">Invited talk</span>
+    <span class="talk-badge badge-contrib">Contributed talk</span>
     <div class="talk-title">Nonlinear semiclassical spectroscopy of ultrafast molecular polariton dynamics</div>
-    <div class="talk-venue">Physics of Quantum Electronics (PQE)</div>
-    <div class="talk-loc">Snowbird, USA</div>
+    <div class="talk-venue">E-MRS Spring Meeting</div>
+    <div class="talk-loc">Strasbourg, France</div>
+    <a class="talk-slides" href="/talks/EMRS_Strasbourg_2026.pdf" target="_blank">Slides ↗</a>
   </div>
 
   <div class="talk-card">
@@ -141,19 +142,18 @@ html[data-theme="dark"] .talks-scroll::-webkit-scrollbar-thumb { background: #44
 
   <div class="talk-card">
     <span class="talk-year">2026</span>
-    <span class="talk-badge badge-contrib">Contributed talk</span>
+    <span class="talk-badge badge-invited">Invited talk</span>
     <div class="talk-title">Nonlinear semiclassical spectroscopy of ultrafast molecular polariton dynamics</div>
-    <div class="talk-venue">E-MRS Spring Meeting</div>
-    <div class="talk-loc">Strasbourg, France</div>
-    <a class="talk-slides" href="/talks/EMRS_Strasbourg_2026.pdf" target="_blank">Slides ↗</a>
+    <div class="talk-venue">Physics of Quantum Electronics (PQE)</div>
+    <div class="talk-loc">Snowbird, USA</div>
   </div>
 
   <div class="talk-card">
     <span class="talk-year">2025</span>
-    <span class="talk-badge badge-contrib">Contributed talk</span>
+    <span class="talk-badge badge-poster">Poster</span>
     <div class="talk-title">Nonlinear semiclassical spectroscopy of ultrafast molecular polariton dynamics</div>
-    <div class="talk-venue">APS March Meeting</div>
-    <div class="talk-loc">Anaheim, USA</div>
+    <div class="talk-venue">Strong Coupling with Organic Molecules</div>
+    <div class="talk-loc">Odense, Denmark</div>
   </div>
 
   <div class="talk-card">
@@ -166,26 +166,10 @@ html[data-theme="dark"] .talks-scroll::-webkit-scrollbar-thumb { background: #44
 
   <div class="talk-card">
     <span class="talk-year">2025</span>
-    <span class="talk-badge badge-poster">Poster</span>
+    <span class="talk-badge badge-contrib">Contributed talk</span>
     <div class="talk-title">Nonlinear semiclassical spectroscopy of ultrafast molecular polariton dynamics</div>
-    <div class="talk-venue">Strong Coupling with Organic Molecules</div>
-    <div class="talk-loc">Odense, Denmark</div>
-  </div>
-
-  <div class="talk-card">
-    <span class="talk-year">2024</span>
-    <span class="talk-badge badge-poster">Poster</span>
-    <div class="talk-title">Nonlinear semiclassical spectroscopy of ultrafast molecular polariton dynamics</div>
-    <div class="talk-venue">Molecular Quantum Technologies (MQT)</div>
-    <div class="talk-loc">Puerto Varas, Chile</div>
-  </div>
-
-  <div class="talk-card">
-    <span class="talk-year">2023</span>
-    <span class="talk-badge badge-poster">Poster</span>
-    <div class="talk-title">Molecular optomechanics with surface lattice resonances</div>
-    <div class="talk-venue">Gordon Research Conference: Quantum Control of Light and Matter</div>
-    <div class="talk-loc">Rhode Island, USA</div>
+    <div class="talk-venue">APS March Meeting</div>
+    <div class="talk-loc">Anaheim, USA</div>
   </div>
 
 </div>
