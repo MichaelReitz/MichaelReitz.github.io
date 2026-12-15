@@ -12,22 +12,14 @@
     <![endif]-->
     {% include head-custom.html %}
     <style>
-      /* Nav links - explicit colors for both modes */
-      header nav ul li a {
-        color: rgba(255,255,255,0.75);
-      }
-      header nav ul li a:hover,
+      /* Active nav link - highlight current page */
       header nav ul li a.active-link {
-        color: #fff;
         font-weight: bold;
+        color: #fff;
+        text-decoration: underline;
       }
-      html[data-theme="dark"] header nav ul li a {
-        color: #adbac7;
-      }
-      html[data-theme="dark"] header nav ul li a:hover,
       html[data-theme="dark"] header nav ul li a.active-link {
         color: #e6edf3;
-        font-weight: bold;
       }
 
       /* Dark mode toggle button */
@@ -262,6 +254,7 @@
     </script>
   </body>
 </html>
+
 
 
 
