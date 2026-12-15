@@ -28,12 +28,6 @@ My publications can be found through the following links:
 - [ChemRxiv (some works)](https://chemrxiv.org/engage/chemrxiv/search-dashboard?text=%22Michael%20Reitz%22)
 
 
-## Other scientific activities
-
-I serve or have served as a referee for the following journals: Physical Review (PRX, PRX Quantum, Phys. Rev. Lett., PR Research, PRA, PRB,
-PR Applied), Nano Letters, Optica, Optics Letters, Nanophotonics, Communications
-Physics, Journal of Chemical Physics, Journal of Physical Chemistry Letters
-
 ## Recent Talks & Presentations
 
 <style>
@@ -182,4 +176,10 @@ html[data-theme="dark"] .talks-scroll::-webkit-scrollbar-thumb { background: #44
   document.getElementById('talks-next').addEventListener('click', function(){ sc.scrollBy({left:  260, behavior:'smooth'}); });
 })();
 </script>
+
+## Other scientific activities
+
+I serve or have served as a referee for the following journals: Physical Review (PRX, PRX Quantum, Phys. Rev. Lett., PR Research, PRA, PRB,
+PR Applied), Nano Letters, Optica, Optics Letters, Nanophotonics, Communications
+Physics, Journal of Chemical Physics, Journal of Physical Chemistry Letters
 
