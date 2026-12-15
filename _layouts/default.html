@@ -12,11 +12,22 @@
     <![endif]-->
     {% include head-custom.html %}
     <style>
-      /* Active nav link indicator */
+      /* Nav links - explicit colors for both modes */
+      header nav ul li a {
+        color: rgba(255,255,255,0.75);
+      }
+      header nav ul li a:hover,
       header nav ul li a.active-link {
-        font-weight: bold;
         color: #fff;
-        opacity: 1;
+        font-weight: bold;
+      }
+      html[data-theme="dark"] header nav ul li a {
+        color: #adbac7;
+      }
+      html[data-theme="dark"] header nav ul li a:hover,
+      html[data-theme="dark"] header nav ul li a.active-link {
+        color: #e6edf3;
+        font-weight: bold;
       }
 
       /* Dark mode toggle button */
@@ -251,6 +262,7 @@
     </script>
   </body>
 </html>
+
 
 
 
