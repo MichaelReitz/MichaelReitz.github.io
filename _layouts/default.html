@@ -12,20 +12,6 @@
     <![endif]-->
     {% include head-custom.html %}
     <style>
-      /* Active nav link - highlight current page */
-      header nav ul li a.active-link {
-        font-weight: bold;
-        color: #fff;
-        background: rgba(30, 100, 200, 0.45);
-        border-radius: 3px;
-        padding: 2px 8px;
-        margin-left: -8px;
-        display: inline-block;
-      }
-      html[data-theme="dark"] header nav ul li a.active-link {
-        color: #e6edf3;
-        background: rgba(56, 139, 253, 0.25);
-      }
 
       /* Dark mode toggle button */
       #theme-toggle {
@@ -126,7 +112,7 @@
       }
 
       /* Smooth transitions */
-      body, .wrapper header, .wrapper section, .wrapper footer {
+      body, .wrapper section, .wrapper footer {
         transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
       }
 
@@ -175,13 +161,13 @@
         <nav style="margin-top: 12px;">
           <ul style="list-style: none; padding: 0; margin: 0;">
             <li style="margin-bottom: 6px;">
-              <a href="{{ "/" | absolute_url }}"{% if page.url == "/" %} class="active-link"{% endif %}>Home</a>
+              <a href="{{ "/" | absolute_url }}">Home</a>
             </li>
             <li style="margin-bottom: 6px;">
-              <a href="{{ "/research" | absolute_url }}"{% if page.url contains "research" %} class="active-link"{% endif %}>Research</a>
+              <a href="{{ "/research" | absolute_url }}">Research</a>
             </li>
             <li style="margin-bottom: 6px;">
-              <a href="{{ "/california-sunsets" | absolute_url }}"{% if page.url contains "california-sunsets" %} class="active-link"{% endif %}>Sunsets</a>
+              <a href="{{ "/california-sunsets" | absolute_url }}">Sunsets</a>
             </li>
           </ul>
         </nav>
@@ -250,6 +236,7 @@
     </script>
   </body>
 </html>
+
 
 
 
