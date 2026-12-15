@@ -12,6 +12,16 @@
     <![endif]-->
     {% include head-custom.html %}
     <style>
+      /* Active nav link indicator */
+      header nav ul li a.active-link {
+        font-weight: bold;
+        border-left: 3px solid rgba(255,255,255,0.7);
+        padding-left: 7px;
+        margin-left: -10px;
+      }
+      html[data-theme="dark"] header nav ul li a.active-link {
+        border-left-color: rgba(200,220,255,0.6);
+      }
 
       /* Dark mode toggle button */
       #theme-toggle {
@@ -89,10 +99,6 @@
       html[data-theme="dark"] .wrapper section strong {
         color: #c9d1d9;
       }
-      html[data-theme="dark"] .wrapper section a strong,
-      html[data-theme="dark"] .wrapper section a em {
-        color: inherit;
-      }
       html[data-theme="dark"] .wrapper footer {
         background-color: #0d1117;
         color: #8b949e;
@@ -123,11 +129,16 @@
       }
       html[data-theme="dark"] .wrapper section hr {
         border-color: #30363d;
-        background: #30363d;
-        background-color: #30363d;
       }
 
-
+      /* Page fade-in */
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(6px); }
+        to   { opacity: 1; transform: translateY(0); }
+      }
+      .wrapper {
+        animation: fadeIn 0.35s ease both;
+      }
     </style>
   </head>
   <body>
@@ -161,13 +172,13 @@
         <nav style="margin-top: 12px;">
           <ul style="list-style: none; padding: 0; margin: 0;">
             <li style="margin-bottom: 6px;">
-              <a href="{{ "/" | absolute_url }}">Home</a>
+              <a href="{{ "/" | absolute_url }}" class="nav-link{% if page.url == "/" %} active-link{% endif %}">Home</a>
             </li>
             <li style="margin-bottom: 6px;">
-              <a href="{{ "/research" | absolute_url }}">Research</a>
+              <a href="{{ "/research" | absolute_url }}" class="nav-link{% if page.url contains "research" %} active-link{% endif %}">Research</a>
             </li>
             <li style="margin-bottom: 6px;">
-              <a href="{{ "/california-sunsets" | absolute_url }}">Sunsets</a>
+              <a href="{{ "/california-sunsets" | absolute_url }}" class="nav-link{% if page.url contains "california-sunsets" %} active-link{% endif %}">Sunsets</a>
             </li>
           </ul>
         </nav>
@@ -236,15 +247,6 @@
     </script>
   </body>
 </html>
-
-
-
-
-
-
-
-
-
 
 
 
