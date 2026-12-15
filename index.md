@@ -177,6 +177,8 @@ html[data-theme="dark"] .talks-scroll::-webkit-scrollbar-thumb { background: #44
 })();
 </script>
 
+<div style="margin-top: 2em;"></div>
+
 ## Other scientific activities
 
 I serve or have served as a referee for the following journals: Physical Review (PRX, PRX Quantum, Phys. Rev. Lett., PR Research, PRA, PRB,
