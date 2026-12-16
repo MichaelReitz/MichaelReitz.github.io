@@ -1,4 +1,4 @@
----
+﻿---
 title: "Michael Reitz"
 layout: default
 ---

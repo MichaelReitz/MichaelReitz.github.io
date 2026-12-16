@@ -11,6 +11,8 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.min.js"></script>
     <![endif]-->
     {% include head-custom.html %}
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css">
     <style>
       /* Active nav link indicator */
       header nav ul li a.active-link {
@@ -139,6 +141,13 @@
       .wrapper {
         animation: fadeIn 0.35s ease both;
       }
+
+      /* Social icons */
+      .social-icons { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+      .social-icons a { color: rgba(255,255,255,0.78); font-size: 1.0em; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.28); transition: color 0.15s, border-color 0.15s, background 0.15s; }
+      .social-icons a:hover { color: #fff !important; border-color: rgba(255,255,255,0.7); background: rgba(255,255,255,0.12); text-decoration: none; }
+      html[data-theme=dark] .social-icons a { color: rgba(173,186,199,0.8); border-color: rgba(173,186,199,0.22); }
+      html[data-theme=dark] .social-icons a:hover { color: #e6edf3 !important; border-color: rgba(173,186,199,0.6); background: rgba(255,255,255,0.08); }
     </style>
   </head>
   <body>
@@ -178,10 +187,21 @@
               <a href="{{ "/research" | absolute_url }}" class="nav-link{% if page.url contains "research" %} active-link{% endif %}">Research</a>
             </li>
             <li style="margin-bottom: 6px;">
+              <a href="{{ "/publications" | absolute_url }}" class="nav-link{% if page.url contains "publications" %} active-link{% endif %}">Publications</a>
+            </li>
+            <li style="margin-bottom: 6px;">
               <a href="{{ "/california-sunsets" | absolute_url }}" class="nav-link{% if page.url contains "california-sunsets" %} active-link{% endif %}">Sunsets</a>
             </li>
           </ul>
         </nav>
+        <div class="social-icons">
+          <a href="mailto:mireitz@ucsd.edu" title="Email" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          <a href="https://orcid.org/0000-0002-4484-7209" title="ORCID" aria-label="ORCID" target="_blank" rel="noopener"><i class="ai ai-orcid"></i></a>
+          <a href="https://scholar.google.com/citations?user=fWJToM8AAAAJ&hl=en" title="Google Scholar" aria-label="Google Scholar" target="_blank" rel="noopener"><i class="ai ai-google-scholar"></i></a>
+          <a href="https://arxiv.org/search/?searchtype=author&query=Reitz%2C+M" title="arXiv" aria-label="arXiv" target="_blank" rel="noopener"><i class="ai ai-arxiv"></i></a>
+          <a href="https://www.linkedin.com/in/michael-reitz-686558393/" title="LinkedIn" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i></a>
+          <a href="https://github.com/MichaelReitz" title="GitHub" aria-label="GitHub" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+        </div>
 
         {% if site.github.is_project_page %}
         <p class="view"><a href="{{ site.github.repository_url }}">View the Project on GitHub <small>{{ site.github.repository_nwo }}</small></a></p>
