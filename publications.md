@@ -1,11 +1,11 @@
----
+﻿---
 title: "Publications – Michael Reitz"
 layout: default
 ---
 
 ## Publications
 
-For the complete and up-to-date list, see [Google Scholar](https://scholar.google.com/citations?user=fWJToM8AAAAJ&hl=en).
+External profiles: [Google Scholar](https://scholar.google.com/citations?user=fWJToM8AAAAJ&hl=en) &middot; [arXiv](https://arxiv.org/search/?searchtype=author&query=Reitz%2C+M) &middot; [ChemRxiv](https://chemrxiv.org/engage/chemrxiv/search-dashboard?text=%22Michael%20Reitz%22) &middot; [ORCID](https://orcid.org/0000-0002-4484-7209)
 
 ---
 

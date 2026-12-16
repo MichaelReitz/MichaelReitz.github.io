@@ -19,15 +19,6 @@ You can learn more about my research on the [Research](research) page.
 
 Feel free to reach out to me at **mireitz [at] ucsd [dot] edu**.
 
-## Publications
-
-My publications can be found through the following links:
-
-- [Google Scholar](https://scholar.google.com/citations?user=fWJToM8AAAAJ&hl=en)
-- [arXiv](https://arxiv.org/search/?searchtype=author&query=Reitz%2C+M)
-- [ChemRxiv (some works)](https://chemrxiv.org/engage/chemrxiv/search-dashboard?text=%22Michael%20Reitz%22)
-
-
 ## Recent Talks & Presentations
 
 <style>
